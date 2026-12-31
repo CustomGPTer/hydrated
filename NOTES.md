@@ -1,11 +1,11 @@
-First release of Hydrated, a water tracker with a bottle that fills as you drink.
+Hydrated 1.0.1 fixes faults found by checking the whole app again. It installs over 1.0.0 and keeps everything you've logged.
 
-- One tap adds a drink and one tap undoes it, with your own cups and a marker for about where you'd be by now
-- Charts for the day, week, month and year, a litres calendar, and a one-page monthly summary to share
-- Five home-screen widgets, a quick settings button, and reminders that stop when you meet your goal
-- Goals from published health guidance, a fluid limit mode, and caffeine if you want it
-- Health Connect, backup and spreadsheet export
-- Eleven languages
-- No adverts, no tracking, no account and no internet permission
+- Fixed the app closing if Undo was tapped twice after deleting a drink
+- A double tap on Add or Save no longer logs the same drink twice
+- The clock and battery stay readable whichever look you choose
+- "In 30 minutes" on a reminder comes back even late in the evening, and a reminder clears once you've had a drink
+- Choosing English in the app keeps your own country's dates and week
+- Charts for small goals and limits now say millilitres, not litres
+- More reliable sharing with Health Connect, and less battery used
 
 Needs Android 10 or later. More at https://torusapps.com/hydrated/
